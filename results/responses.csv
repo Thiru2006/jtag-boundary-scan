@@ -1,0 +1,29 @@
+case,drive,captured,mismatch
+Healthy,00,00,0
+Healthy,01,01,0
+Healthy,10,10,0
+Healthy,11,11,0
+Wire 0 SA0,00,00,0
+Wire 0 SA0,01,00,1
+Wire 0 SA0,10,10,0
+Wire 0 SA0,11,10,1
+Wire 0 SA1,00,01,1
+Wire 0 SA1,01,01,0
+Wire 0 SA1,10,11,1
+Wire 0 SA1,11,11,0
+Wire 1 SA0,00,00,0
+Wire 1 SA0,01,01,0
+Wire 1 SA0,10,00,1
+Wire 1 SA0,11,01,1
+Wire 1 SA1,00,10,1
+Wire 1 SA1,01,11,1
+Wire 1 SA1,10,10,0
+Wire 1 SA1,11,11,0
+Wired AND,00,00,0
+Wired AND,01,00,1
+Wired AND,10,00,1
+Wired AND,11,11,0
+Swapped,00,00,0
+Swapped,01,10,1
+Swapped,10,01,1
+Swapped,11,11,0
